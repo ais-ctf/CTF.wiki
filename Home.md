@@ -3,7 +3,7 @@
 ** Point Of Contact (POC) for the CTF is: Mike a.k.a Slacker.
 
 # Challenges:
-[Challenges](https://github.com/ais-ctf/CTF/xxxx)
+[Challenges](https://github.com/ais-ctf/CTF/wiki/Challenges)
 
 # Goals:
 *  To tackle Capture The Flag challenges, in order to grow as a team, share knowledge and grow our Cyber Security Community.
