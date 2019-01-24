@@ -11,7 +11,7 @@
 * Document the solutions, give acknowledgement to the people that participate.
 
 # Documentation
-I created a section on this, I can't stress this enough! Really READ THIS!!! Please READ This!!! When doing things like CTF, or items requiring deep thought. [Click Here!!!](https://github.com/ais-ctf/CTF/blob/master/Documentation.md)
+I created a section on this, I can't stress this enough! Really READ THIS!!! Please READ This!!! When doing things like CTF, or items requiring deep thought. [Click Here!!!](https://github.com/ais-ctf/CTF/wiki/Documentation)
 
 # CTF Schedule:
 * The CTF kick off will be on the first Wednesday of every Month at 10AM Eastern.
