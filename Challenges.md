@@ -1,13 +1,16 @@
+## February Challenge(s):
+### Challenges 1 - 2 are on *Root-me**:
+1. XSS - Stored 1 - [Link](https://www.root-me.org/en/Challenges/Web-Client/XSS-Stored-1)
+2. Improper Redirect - [Link](https://www.root-me.org/en/Challenges/Web-Server/Improper-redirect)
+
+### Challenge 6 is on **Hack The Box**
+3. HDC
+
 ## January Challenge(s):
 ### Challenges 1 - 3 are on *Root-me**:
 1. HTTP POST - [Link](https://www.root-me.org/en/Challenges/Web-Server/HTTP-POST)
 2. HTTP Directory Indexing - [Link](https://www.root-me.org/en/Challenges/Web-Server/HTTP-directory-indexing)
 3. File upload - double extensions - [Link](https://www.root-me.org/en/Challenges/Web-Server/File-upload-double-extensions)
-4. XSS - Stored 1 - [Link](https://www.root-me.org/en/Challenges/Web-Client/XSS-Stored-1)
-5. Improper Redirect - [Link](https://www.root-me.org/en/Challenges/Web-Server/Improper-redirect)
-
-### Challenge 6 is on **Hack The Box**
-6. HDC
 
 ## November Challenge(s):
 ### Challenges 1 - 3 are on *Root-me**:
